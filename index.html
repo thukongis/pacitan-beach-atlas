@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,326 +6,281 @@
 <title>PACITAN BEACH ATLAS | 70 Mile Sea Paradise</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet-gpx@2.1.2/gpx.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css">
 
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: #173044;
-  background: #f4f7f8;
-}
-header {
-  height: 70px;
-  background: #102b40;
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 24px;
-}
-.brand { font-size: 19px; font-weight: bold; letter-spacing: 1px; }
-.brand small {
-  display: block;
-  color: #7edce4;
-  font-size: 10px;
-  margin-top: 4px;
-  letter-spacing: 2px;
-}
-.status { font-size: 12px; color: #b9d9e3; }
-main {
-  display: grid;
-  grid-template-columns: 350px 1fr;
-  height: calc(100vh - 70px);
-}
-.sidebar {
-  background: white;
-  padding: 22px;
-  overflow-y: auto;
-  border-right: 1px solid #dce5e9;
-}
-h2 { font-size: 20px; margin: 0 0 8px; }
-.subtitle { font-size: 12px; color: #71818b; line-height: 1.6; }
-.search {
-  width: 100%;
-  padding: 13px;
-  margin: 20px 0;
-  border: 1px solid #d6e0e5;
-  border-radius: 8px;
-  font-size: 13px;
-}
-.section-title {
-  font-size: 12px;
-  font-weight: bold;
-  margin: 18px 0 10px;
-  letter-spacing: 1px;
-}
-.info-card {
-  padding: 14px;
-  background: #edf6f7;
-  border-radius: 9px;
-  margin-bottom: 12px;
-}
-.info-card strong { font-size: 13px; }
-.info-card p {
-  font-size: 12px;
-  color: #607681;
-  line-height: 1.5;
-  margin-bottom: 0;
-}
-.upload {
-  display: block;
-  padding: 13px;
-  border: 1px dashed #75aeb9;
-  border-radius: 8px;
-  text-align: center;
-  color: #167c91;
-  font-size: 12px;
-  cursor: pointer;
-  margin-top: 10px;
-}
-.upload input { display: none; }
-#map { width: 100%; height: 100%; }
-.map-label {
-  position: absolute;
-  z-index: 500;
-  top: 15px;
-  right: 15px;
-  background: white;
-  padding: 12px 15px;
-  border-radius: 8px;
-  box-shadow: 0 2px 12px #0002;
-  font-size: 12px;
-}
-footer {
-  font-size: 10px;
-  color: #84949d;
-  margin-top: 25px;
-}
-@media(max-width:700px) {
-  header { height: 62px; padding: 0 14px; }
-  .brand { font-size: 15px; }
-  main {
-    display: flex;
-    flex-direction: column;
-    height: auto;
-  }
-  .sidebar { order: 2; border: 0; }
-  #map { height: 58vh; min-height: 360px; order: 1; }
-  .status { font-size: 10px; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#173044;background:#f4f7f8}
+header{height:70px;background:#102b40;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.brand{font-size:19px;font-weight:bold;letter-spacing:1px}
+.brand small{display:block;color:#7edce4;font-size:10px;margin-top:4px;letter-spacing:2px}
+.status{font-size:12px;color:#b9d9e3}
+main{display:grid;grid-template-columns:350px 1fr;height:calc(100vh - 70px)}
+.sidebar{background:#fff;padding:22px;overflow-y:auto;border-right:1px solid #dce5e9}
+h2{font-size:20px;margin:0 0 8px}
+.subtitle{font-size:12px;color:#71818b;line-height:1.6}
+.search{width:100%;padding:13px;margin:20px 0 10px;border:1px solid #d6e0e5;border-radius:8px;font-size:13px}
+.section-title{font-size:12px;font-weight:bold;margin:18px 0 10px;letter-spacing:1px}
+.info-card{padding:14px;background:#edf6f7;border-radius:9px;margin-bottom:12px}
+.info-card strong{font-size:13px}
+.info-card p{font-size:12px;color:#607681;line-height:1.5;margin:7px 0 0}
+.action-btn{width:100%;padding:11px;border:1px solid #75aeb9;border-radius:8px;background:#fff;color:#167c91;font-size:12px;cursor:pointer;margin-top:9px}
+.action-btn:hover{background:#eaf6f7}
+#map{width:100%;height:100%;min-height:400px}
+footer{font-size:10px;color:#84949d;margin-top:25px;line-height:1.5}
+.popup{min-width:210px;max-width:260px}
+.popup h3{font-size:16px;margin:0 0 8px;color:#102b40}
+.popup p{font-size:12px;line-height:1.5;margin:5px 0;color:#526773}
+.popup img{width:100%;height:130px;object-fit:cover;border-radius:7px;margin:3px 0 7px}
+.popup .navlink{display:block;text-align:center;text-decoration:none;background:#102b40;color:white;padding:9px;border-radius:6px;margin-top:9px;font-size:12px}
+.leaflet-routing-container{max-width:300px;max-height:45vh;overflow:auto}
+@media(max-width:700px){
+ header{height:62px;padding:0 14px}.brand{font-size:15px}
+ main{display:flex;flex-direction:column;height:auto}
+ #map{height:58vh;min-height:380px;order:1}
+ .sidebar{order:2;border:0;padding:18px}
+ .status{font-size:9px}
+ .leaflet-routing-container{max-width:230px}
 }
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="brand">
-    PACITAN BEACH ATLAS
-    <small>70 MILE SEA PARADISE</small>
-  </div>
-  <div class="status">INTERACTIVE COASTAL EXPLORER</div>
+ <div class="brand">PACITAN BEACH ATLAS<small>70 MILE SEA PARADISE</small></div>
+ <div class="status">INTERACTIVE COASTAL EXPLORER</div>
 </header>
 
 <main>
-  <aside class="sidebar">
-    <h2>Explore Pacitan</h2>
-    <div class="subtitle">
-      Jelajahi keindahan pesisir Pacitan melalui peta digital.
-    </div>
+ <aside class="sidebar">
+  <h2>Explore Pacitan</h2>
+  <div class="subtitle">Jelajahi keindahan pesisir Pacitan melalui peta digital.</div>
 
-    <input
-      class="search"
-      id="search"
-      type="text"
-      placeholder="Cari nama pantai..."
-    >
+  <input class="search" id="search" type="search" placeholder="Cari nama pantai...">
+  <div id="searchResults" aria-live="polite"></div>
 
-    <div class="section-title">PETA EKSPLORASI</div>
+  <div class="section-title">PETA EKSPLORASI</div>
+  <div class="info-card">
+   <strong>🌊 Destinasi Pantai</strong>
+   <p id="beachCount">Memuat data destinasi pantai...</p>
+  </div>
 
-    <div class="info-card">
-      <strong>🌊 Destinasi Pantai</strong>
-      <p id="beachCount">
-        Data lokasi pantai akan ditambahkan pada tahap berikutnya.
-      </p>
-    </div>
+  <div class="section-title">NAVIGASI</div>
+  <div class="info-card">
+   <strong>📍 Lokasi Saya</strong>
+   <p id="locationStatus">Aktifkan lokasi untuk melihat posisi Anda dan membuat rute ke pantai.</p>
+   <button class="action-btn" id="locateBtn" type="button">GUNAKAN LOKASI SAYA</button>
+  </div>
+  <div class="info-card">
+   <strong>🧭 Petunjuk rute</strong>
+   <p>Pilih pin pantai, lalu tekan tombol navigasi untuk mendapatkan rute melalui jalan raya.</p>
+  </div>
 
-    <div class="section-title">INFORMASI PETA</div>
+  <div class="section-title">EKSPEDISI MERAH PUTIH</div>
+  <div class="info-card">
+   <strong>📌 Jalur Ekspedisi GPX</strong>
+   <p id="gpxStatus">Memuat jalur ekspedisi permanen...</p>
+  </div>
 
-    <div class="info-card">
-      <strong>70 Mile Sea Paradise</strong>
-      <p>
-        Digital coastal atlas of Pacitan, East Java, Indonesia.
-        Explore beaches, coastal routes and natural destinations.
-      </p>
-    </div>
+  <div class="section-title">INFORMASI PETA</div>
+  <div class="info-card">
+   <strong>70 Mile Sea Paradise</strong>
+   <p>Digital coastal atlas of Pacitan, East Java, Indonesia. Explore beaches, coastal routes and natural destinations.</p>
+  </div>
 
-    <footer>
-      PACITAN BEACH ATLAS © 2026<br>
-      Developed for Pacitan Coastal Exploration.
-    </footer>
-  </aside>
-
-  <div id="map"></div>
+  <footer>PACITAN BEACH ATLAS © 2026<br>Developed for Pacitan Coastal Exploration.</footer>
+ </aside>
+ <div id="map"></div>
 </main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet-gpx@2.1.2/gpx.js"></script>
-
+<script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
 <script>
-// Pusat peta Pacitan
+'use strict';
+
+// KONFIGURASI FILE DATA
+const GEOJSON_FILE = './pacitan-beaches.geojson';
+// Simpan file GPX ekspedisi di folder yang sama dengan nama ini.
+const EXPEDITION_GPX_FILE = './ekspedisi-merah-putih.gpx';
+// Simpan foto di folder images dengan nama file sesuai slug nama pantai.
+const IMAGE_FOLDER = './images/';
+
 const map = L.map('map').setView([-8.20, 111.10], 10);
-
-// Peta dasar OpenStreetMap
-const osm = L.tileLayer(
-  'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-  {
-    maxZoom: 19,
-    attribution: '&copy; OpenStreetMap contributors'
-  }
-).addTo(map);
-
-// Peta satelit Esri
-const satellite = L.tileLayer(
-  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-  {
-    attribution: 'Tiles &copy; Esri'
-  }
-);
-
-// Pengaturan layer
-L.control.layers({
-  "Peta Jalan": osm,
-  "Satelit": satellite
+const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+ maxZoom:19,attribution:'&copy; OpenStreetMap contributors'
 }).addTo(map);
+const satellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{
+ attribution:'Tiles &copy; Esri',maxZoom:19
+});
+L.control.layers({'Peta Jalan':osm,'Satelit':satellite}).addTo(map);
 
-  
-// ======================================
-// DATABASE 70 PANTAI PACITAN
-// ======================================
+let beachFeatures = [];
+let beachLayer = L.featureGroup().addTo(map);
+let userLocation = null;
+let routingControl = null;
+let userMarker = null;
 
-fetch('./pacitan-beaches.geojson')
-  .then(response => {
-    if (!response.ok) {
-      throw new Error('File GeoJSON tidak ditemukan');
-    }
-    return response.json();
-  })
-  .then(data => {
+function escapeHTML(value){
+ return String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function getRawName(p){
+ return p.name || p.nama || p.Nama || p.nama_pantai || p.NAMA || p.title || 'Destinasi Pacitan';
+}
+function displayBeachName(raw){
+ const clean = String(raw).trim().replace(/^pantai\s+/i,'').trim();
+ return /^pantai$/i.test(clean) ? 'Pantai Pacitan' : 'Pantai ' + clean;
+}
+function slugify(name){
+ return String(name).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  .toLowerCase().replace(/^pantai\s+/,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+}
+function imageCandidates(name){
+ const slug = slugify(name);
+ return [`${IMAGE_FOLDER}pantai-${slug}.jpg`,`${IMAGE_FOLDER}pantai-${slug}.jpeg`,`${IMAGE_FOLDER}pantai-${slug}.png`,`${IMAGE_FOLDER}${slug}.jpg`];
+}
+function popupContent(feature,latlng){
+ const p = feature.properties || {};
+ const name = displayBeachName(getRawName(p));
+ const description = p.description || p.deskripsi || p.keterangan || '';
+ const coords = `${latlng.lat},${latlng.lng}`;
+ const googleUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(coords)}&travelmode=driving`;
+ const candidates = imageCandidates(name);
+ const firstImage = candidates[0];
+ const safeName = escapeHTML(name);
+ const safeDesc = escapeHTML(description);
+ return `<div class="popup">
+  <h3>${safeName}</h3>
+  <img src="${firstImage}" data-image-index="0" alt="${safeName}" onerror="tryNextBeachImage(this, ${JSON.stringify(candidates).replace(/"/g,'&quot;')})">
+  <p>70 Mile Sea Paradise · Pacitan, Jawa Timur</p>
+  ${safeDesc ? `<p>${safeDesc}</p>` : ''}
+  <a class="navlink" href="${googleUrl}" target="_blank" rel="noopener">📍 ARAHKAN KE PANTAI INI</a>
+ </div>`;
+}
+window.tryNextBeachImage = function(img,candidates){
+ const next = Number(img.dataset.imageIndex || 0) + 1;
+ if(next < candidates.length){
+  img.dataset.imageIndex = String(next);
+  img.src = candidates[next];
+ }else{
+  img.style.display = 'none';
+ }
+};
 
-    const beachLayer = L.geoJSON(data, {
-
-      pointToLayer: function(feature, latlng) {
-        return L.circleMarker(latlng, {
-          radius: 7,
-          color: '#ffffff',
-          weight: 2,
-          fillColor: '#e05252',
-          fillOpacity: 1
-        });
-      },
-
-      onEachFeature: function(feature, layer) {
-        const p = feature.properties || {};
-
-        const name =
-          p.name ||
-          p.nama ||
-          p.Nama ||
-          p.nama_pantai ||
-          'Pantai Pacitan';
-
-        layer.bindPopup(`
-          <div style="min-width:160px">
-            <h3>${name}</h3>
-            <p>70 Mile Sea Paradise</p>
-          </div>
-        `);
-      }
-
-    }).addTo(map);
-
-    if (beachLayer.getLayers().length > 0) {
-      map.fitBounds(beachLayer.getBounds(), {
-        padding: [30, 30]
-      });
-    }
-
-    console.log('Data pantai berhasil dimuat!');
-
-  })
-  .catch(error => {
-    console.error('Gagal memuat data pantai:', error);
+function addBeaches(data){
+ beachFeatures = (data.features || []).filter(f=>f.geometry && f.geometry.type==='Point');
+ beachLayer.clearLayers();
+ beachFeatures.forEach(feature=>{
+  const coords = feature.geometry.coordinates;
+  if(!Array.isArray(coords) || coords.length<2) return;
+  const latlng = L.latLng(coords[1],coords[0]);
+  const marker = L.circleMarker(latlng,{
+   radius:7,color:'#fff',weight:2,fillColor:'#e05252',fillOpacity:1
   });
+  marker.bindPopup(popupContent(feature,latlng));
+  marker.feature = feature;
+  marker.on('click',()=>{ if(userLocation) drawRoadRoute(userLocation,latlng); });
+  marker.addTo(beachLayer);
+ });
+ document.getElementById('beachCount').textContent =
+  `${beachLayer.getLayers().length} destinasi pantai berhasil dimuat.`;
+ if(beachLayer.getLayers().length) map.fitBounds(beachLayer.getBounds(),{padding:[30,30],maxZoom:12});
+}
 
+fetch(GEOJSON_FILE)
+ .then(r=>{if(!r.ok) throw new Error(`HTTP ${r.status}: ${GEOJSON_FILE}`);return r.json();})
+ .then(addBeaches)
+ .catch(err=>{
+  console.error('Gagal memuat GeoJSON:',err);
+  document.getElementById('beachCount').textContent='Data pantai gagal dimuat. Pastikan pacitan-beaches.geojson berada satu folder dengan index.html.';
+ });
 
-// Grup jalur ekspedisi
-const expeditionLayer = L.featureGroup().addTo(map);
+// Jalur GPX permanen — tidak memerlukan upload dari pengunjung.
+const gpxLayer = L.featureGroup().addTo(map);
+const gpx = new L.GPX(EXPEDITION_GPX_FILE,{
+ async:true,
+ marker_options:{startIconUrl:'',endIconUrl:'',shadowUrl:''},
+ polyline_options:{color:'#d62828',weight:5,opacity:.9}
+});
+gpx.on('loaded',e=>{
+ gpxLayer.addLayer(e.target);
+ document.getElementById('gpxStatus').textContent='Jalur Ekspedisi Merah Putih berhasil ditampilkan pada peta.';
+});
+gpx.on('error',()=>{
+ document.getElementById('gpxStatus').textContent='File GPX belum ditemukan. Letakkan file GPX ekspedisi di folder yang sama dan beri nama ekspedisi-merah-putih.gpx.';
+ console.warn('GPX tidak ditemukan:',EXPEDITION_GPX_FILE);
+});
+gpx.addTo(gpxLayer);
 
-// Upload GPX
-document.getElementById('gpxFile').addEventListener('change', function(e) {
-  const file = e.target.files[0];
-  if (!file) return;
-
-  expeditionLayer.clearLayers();
-
-  const url = URL.createObjectURL(file);
-
-  const gpx = new L.GPX(url, {
-    async: true,
-    marker_options: {
-      startIconUrl: '',
-      endIconUrl: '',
-      shadowUrl: ''
-    },
-    polyline_options: {
-      color: '#e63946',
-      weight: 5,
-      opacity: 0.9
-    }
+// Cari pantai berdasarkan nama dan arahkan peta ke pin.
+const searchInput = document.getElementById('search');
+const searchResults = document.getElementById('searchResults');
+searchInput.addEventListener('input',function(){
+ const q = this.value.trim().toLocaleLowerCase('id');
+ searchResults.innerHTML='';
+ if(!q) return;
+ const matches = beachLayer.getLayers().filter(marker=>{
+  const name = displayBeachName(getRawName(marker.feature.properties || {})).toLocaleLowerCase('id');
+  return name.includes(q);
+ }).slice(0,8);
+ matches.forEach(marker=>{
+  const name = displayBeachName(getRawName(marker.feature.properties || {}));
+  const button = document.createElement('button');
+  button.type='button';button.className='action-btn';button.textContent=name;
+  button.addEventListener('click',()=>{
+   map.setView(marker.getLatLng(),15);
+   marker.openPopup();
+   searchResults.innerHTML='';
   });
-
-  gpx.on('loaded', function(event) {
-    map.fitBounds(event.target.getBounds());
-    document.getElementById('gpxStatus').textContent =
-      'Jalur ekspedisi berhasil dimuat.';
-    URL.revokeObjectURL(url);
-  });
-
-  gpx.on('error', function() {
-    document.getElementById('gpxStatus').textContent =
-      'Gagal membaca GPX. Periksa file kamu.';
-    URL.revokeObjectURL(url);
-  });
-
-  gpx.addTo(expeditionLayer);
+  searchResults.appendChild(button);
+ });
+ if(!matches.length){
+  const p=document.createElement('p');p.className='subtitle';p.textContent='Pantai tidak ditemukan.';searchResults.appendChild(p);
+ }
 });
 
-// DATA PANTAI AKAN DIMASUKKAN PADA TAHAP SELANJUTNYA
-const beaches = [];
-
-// Pencarian pantai
-document.getElementById('search').addEventListener('input', function() {
-  const query = this.value.toLowerCase();
-
-  if (!query) {
-    map.setView([-8.20, 111.10], 10);
-    return;
-  }
-
-  const result = beaches.find(beach =>
-    beach.name.toLowerCase().includes(query)
-  );
-
-  if (result) {
-    map.setView([result.lat, result.lng], 15);
-  }
+// GPS pengunjung dan rute jalan raya ke pantai yang dipilih.
+document.getElementById('locateBtn').addEventListener('click',()=>{
+ const status=document.getElementById('locationStatus');
+ if(!navigator.geolocation){
+  status.textContent='Browser ini tidak mendukung GPS/geolocation.';return;
+ }
+ status.textContent='Meminta izin akses lokasi...';
+ navigator.geolocation.getCurrentPosition(pos=>{
+  userLocation=L.latLng(pos.coords.latitude,pos.coords.longitude);
+  if(userMarker) map.removeLayer(userMarker);
+  userMarker=L.marker(userLocation).addTo(map).bindPopup('Lokasi Anda').openPopup();
+  map.setView(userLocation,13);
+  status.textContent='Lokasi berhasil ditemukan. Klik pin pantai untuk membuat rute jalan raya.';
+ },err=>{
+  const messages={1:'Izin lokasi ditolak. Izinkan akses lokasi pada browser.',2:'Lokasi tidak berhasil ditentukan.',3:'Permintaan lokasi melewati batas waktu.'};
+  status.textContent=messages[err.code] || 'Gagal mendapatkan lokasi.';
+ },{enableHighAccuracy:true,timeout:15000,maximumAge:30000});
 });
 
-document.getElementById('beachCount').textContent =
-  beaches.length + ' destinasi telah dimasukkan.';
+function drawRoadRoute(start,destination){
+ if(!start){document.getElementById('locationStatus').textContent='Tekan GUNAKAN LOKASI SAYA terlebih dahulu.';return;}
+ if(routingControl) map.removeControl(routingControl);
+ routingControl=L.Routing.control({
+  waypoints:[start,destination],
+  router:L.Routing.osrmv1({serviceUrl:'https://router.project-osrm.org/route/v1'}),
+  show:false,addWaypoints:false,draggableWaypoints:false,fitSelectedRoutes:true,
+  lineOptions:{styles:[{color:'#087e8b',opacity:.9,weight:6}]},
+  createMarker:()=>null
+ }).addTo(map);
+}
+
+// Memungkinkan tombol rute dari pin setelah GPS sudah diaktifkan.
+map.on('popupopen',e=>{
+ const marker=e.popup._source;
+ if(userLocation && marker && marker.getLatLng){
+  const link=e.popup.getElement().querySelector('.navlink');
+  if(link){
+   link.addEventListener('click',()=>{
+    drawRoadRoute(userLocation,marker.getLatLng());
+   });
+  }
+ }
+});
 </script>
-
 </body>
 </html>
