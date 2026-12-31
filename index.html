@@ -213,6 +213,66 @@ L.control.layers({
   "Satelit": satellite
 }).addTo(map);
 
+  
+// ======================================
+// DATABASE 70 PANTAI PACITAN
+// ======================================
+
+fetch('./pacitan-beaches.geojson')
+  .then(response => {
+    if (!response.ok) {
+      throw new Error('File GeoJSON tidak ditemukan');
+    }
+    return response.json();
+  })
+  .then(data => {
+
+    const beachLayer = L.geoJSON(data, {
+
+      pointToLayer: function(feature, latlng) {
+        return L.circleMarker(latlng, {
+          radius: 7,
+          color: '#ffffff',
+          weight: 2,
+          fillColor: '#e05252',
+          fillOpacity: 1
+        });
+      },
+
+      onEachFeature: function(feature, layer) {
+        const p = feature.properties || {};
+
+        const name =
+          p.name ||
+          p.nama ||
+          p.Nama ||
+          p.nama_pantai ||
+          'Pantai Pacitan';
+
+        layer.bindPopup(`
+          <div style="min-width:160px">
+            <h3>${name}</h3>
+            <p>70 Mile Sea Paradise</p>
+          </div>
+        `);
+      }
+
+    }).addTo(map);
+
+    if (beachLayer.getLayers().length > 0) {
+      map.fitBounds(beachLayer.getBounds(), {
+        padding: [30, 30]
+      });
+    }
+
+    console.log('Data pantai berhasil dimuat!');
+
+  })
+  .catch(error => {
+    console.error('Gagal memuat data pantai:', error);
+  });
+
+
 // Grup jalur ekspedisi
 const expeditionLayer = L.featureGroup().addTo(map);
 
