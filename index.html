@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PACITAN BEACH ATLAS | 70 Mile Sea Paradise</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet-gpx@2.1.2/gpx.css">
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #173044;
+  background: #f4f7f8;
+}
+header {
+  height: 70px;
+  background: #102b40;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+.brand { font-size: 19px; font-weight: bold; letter-spacing: 1px; }
+.brand small {
+  display: block;
+  color: #7edce4;
+  font-size: 10px;
+  margin-top: 4px;
+  letter-spacing: 2px;
+}
+.status { font-size: 12px; color: #b9d9e3; }
+main {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  height: calc(100vh - 70px);
+}
+.sidebar {
+  background: white;
+  padding: 22px;
+  overflow-y: auto;
+  border-right: 1px solid #dce5e9;
+}
+h2 { font-size: 20px; margin: 0 0 8px; }
+.subtitle { font-size: 12px; color: #71818b; line-height: 1.6; }
+.search {
+  width: 100%;
+  padding: 13px;
+  margin: 20px 0;
+  border: 1px solid #d6e0e5;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.section-title {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 18px 0 10px;
+  letter-spacing: 1px;
+}
+.info-card {
+  padding: 14px;
+  background: #edf6f7;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+.info-card strong { font-size: 13px; }
+.info-card p {
+  font-size: 12px;
+  color: #607681;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+.upload {
+  display: block;
+  padding: 13px;
+  border: 1px dashed #75aeb9;
+  border-radius: 8px;
+  text-align: center;
+  color: #167c91;
+  font-size: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.upload input { display: none; }
+#map { width: 100%; height: 100%; }
+.map-label {
+  position: absolute;
+  z-index: 500;
+  top: 15px;
+  right: 15px;
+  background: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px #0002;
+  font-size: 12px;
+}
+footer {
+  font-size: 10px;
+  color: #84949d;
+  margin-top: 25px;
+}
+@media(max-width:700px) {
+  header { height: 62px; padding: 0 14px; }
+  .brand { font-size: 15px; }
+  main {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .sidebar { order: 2; border: 0; }
+  #map { height: 58vh; min-height: 360px; order: 1; }
+  .status { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    PACITAN BEACH ATLAS
+    <small>70 MILE SEA PARADISE</small>
+  </div>
+  <div class="status">INTERACTIVE COASTAL EXPLORER</div>
+</header>
+
+<main>
+  <aside class="sidebar">
+    <h2>Explore Pacitan</h2>
+    <div class="subtitle">
+      Jelajahi keindahan pesisir Pacitan melalui peta digital.
+    </div>
+
+    <input
+      class="search"
+      id="search"
+      type="text"
+      placeholder="Cari nama pantai..."
+    >
+
+    <div class="section-title">PETA EKSPLORASI</div>
+
+    <div class="info-card">
+      <strong>🌊 Destinasi Pantai</strong>
+      <p id="beachCount">
+        Data lokasi pantai akan ditambahkan pada tahap berikutnya.
+      </p>
+    </div>
+
+    <div class="section-title">EKSPEDISI MERAH PUTIH</div>
+
+    <div class="info-card">
+      <strong>📍 Jalur Ekspedisi GPX</strong>
+      <p>Masukkan file GPX untuk menampilkan jalur ekspedisi pada peta.</p>
+      <label class="upload">
+        + UPLOAD FILE GPX
+        <input type="file" id="gpxFile" accept=".gpx,application/gpx+xml">
+      </label>
+      <p id="gpxStatus">Belum ada jalur yang dimuat.</p>
+    </div>
+
+    <div class="section-title">INFORMASI PETA</div>
+
+    <div class="info-card">
+      <strong>70 Mile Sea Paradise</strong>
+      <p>
+        Digital coastal atlas of Pacitan, East Java, Indonesia.
+        Explore beaches, coastal routes and natural destinations.
+      </p>
+    </div>
+
+    <footer>
+      PACITAN BEACH ATLAS © 2026<br>
+      Developed for Pacitan Coastal Exploration.
+    </footer>
+  </aside>
+
+  <div id="map"></div>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-gpx@2.1.2/gpx.js"></script>
+
+<script>
+// Pusat peta Pacitan
+const map = L.map('map').setView([-8.20, 111.10], 10);
+
+// Peta dasar OpenStreetMap
+const osm = L.tileLayer(
+  'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {
+    maxZoom: 19,
+    attribution: '&copy; OpenStreetMap contributors'
+  }
+).addTo(map);
+
+// Peta satelit Esri
+const satellite = L.tileLayer(
+  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  {
+    attribution: 'Tiles &copy; Esri'
+  }
+);
+
+// Pengaturan layer
+L.control.layers({
+  "Peta Jalan": osm,
+  "Satelit": satellite
+}).addTo(map);
+
+// Grup jalur ekspedisi
+const expeditionLayer = L.featureGroup().addTo(map);
+
+// Upload GPX
+document.getElementById('gpxFile').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+
+  expeditionLayer.clearLayers();
+
+  const url = URL.createObjectURL(file);
+
+  const gpx = new L.GPX(url, {
+    async: true,
+    marker_options: {
+      startIconUrl: '',
+      endIconUrl: '',
+      shadowUrl: ''
+    },
+    polyline_options: {
+      color: '#e63946',
+      weight: 5,
+      opacity: 0.9
+    }
+  });
+
+  gpx.on('loaded', function(event) {
+    map.fitBounds(event.target.getBounds());
+    document.getElementById('gpxStatus').textContent =
+      'Jalur ekspedisi berhasil dimuat.';
+    URL.revokeObjectURL(url);
+  });
+
+  gpx.on('error', function() {
+    document.getElementById('gpxStatus').textContent =
+      'Gagal membaca GPX. Periksa file kamu.';
+    URL.revokeObjectURL(url);
+  });
+
+  gpx.addTo(expeditionLayer);
+});
+
+// DATA PANTAI AKAN DIMASUKKAN PADA TAHAP SELANJUTNYA
+const beaches = [];
+
+// Pencarian pantai
+document.getElementById('search').addEventListener('input', function() {
+  const query = this.value.toLowerCase();
+
+  if (!query) {
+    map.setView([-8.20, 111.10], 10);
+    return;
+  }
+
+  const result = beaches.find(beach =>
+    beach.name.toLowerCase().includes(query)
+  );
+
+  if (result) {
+    map.setView([result.lat, result.lng], 15);
+  }
+});
+
+document.getElementById('beachCount').textContent =
+  beaches.length + ' destinasi telah dimasukkan.';
+</script>
+
+</body>
+</html>
