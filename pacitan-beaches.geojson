@@ -1,0 +1,1126 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pacitan 70 Pantai",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Nyawiji",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/5XKZM6YB5m8mxQia7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.90417,
+          -8.210139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Kijingan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/e6qUm8cLTSuhBWSu8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.909526,
+          -8.210627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Banyutibo",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/bkSoFkbadbz4WFy98"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.913198,
+          -8.212226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Buyutan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/ZHN93VhuoTBcbegx9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.92064,
+          -8.218654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Seruni",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/JuAkN24XTAqRPtgm6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.933503,
+          -8.221424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Piser",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/F9sGAN8w25pVwMMN6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.936841,
+          -8.223144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Karangbolong",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/JREdesSQt3dgutHR7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.941567,
+          -8.225111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Klayar",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/Ro9C3r8w38ZqfmTY6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.949169,
+          -8.225734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Ngiroboyo",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/NvNtCSv3U2pantRR7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.960374,
+          -8.229109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Nggeben",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/TkjajHdpvfzhfxp98"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.960299,
+          -8.233593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Bresah",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/UaouWRxLDS8Fthmx9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.963593,
+          -8.234187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Blosok",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/jyKQAUZ8EdjJGpPG6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.965578,
+          -8.234113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Ngaliyan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/7jikFfLHPQBYfnaK9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.967965,
+          -8.234981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Waduk",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/ttCwVRj7jSDEmq6s8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.969532,
+          -8.235594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Ngalurombo",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/PFFLDBk79yiz2n5B6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.972999,
+          -8.236957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Njantur",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/adtp6b46MVBJu1F4A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.975008,
+          -8.238849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Sirahtowo",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/j2KxjFhgs71cKbHb9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.977029,
+          -8.238873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Watukarung",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/7Jcwq96qSb7V2vju8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.977474,
+          -8.236739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "Bercak",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/SjvGdyPvfEM8jVRo6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.980248,
+          -8.238964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "Kasab",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/qtxkjsC6Ah4hfD9z9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.982715,
+          -8.240116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "Denombo",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/2DPgwJfGni7nMnQ98"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.985015,
+          -8.241376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "Benteng mati",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/KDwgonjwn9JQ3fsv5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.983631,
+          -8.241011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "Seruni",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/BZnZao3UpmYqjoVb7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.987023,
+          -8.241714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "Nampu",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/v7o4s9ZfQdYM6Te79"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.988358,
+          -8.242717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "Kreweng",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/auShA7khKDtu3w2g8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.989495,
+          -8.243794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "Blue",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/o6Se5BnrHPuDoyxY6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.992484,
+          -8.246717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "Srau",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/fPr8SSnKLPtygP1g6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.000069,
+          -8.251835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "Mulur",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/tWHjEPXdP6C1uKGs6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.017461,
+          -8.248586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "Mlawang",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/EzpwUP22JKGmQryE9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.026773,
+          -8.252154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "Tamperan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/ZWTQawXX9dB3BmsFA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.074409,
+          -8.226384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "Teleng Ria",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/2eCZLX7g6k4sRrY78"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.077618,
+          -8.222344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "Pancer Dorr",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/cM2VtnAFTTbx2LDs5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.098239,
+          -8.223672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "Gelon",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/sjzV79xwx14usQM68"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.10123,
+          -8.241083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "Ngambur",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/XMjR3zxjgKhHv2VT9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.09534,
+          -8.245766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "Butun",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/H5eHmuQTANa6z4iS9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.10265,
+          -8.249306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "Bakung",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/Jjbq1FfDG8aQVgvR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.124054,
+          -8.255152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "Tawang",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/sRGYkNH5Adb93e3c7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.158645,
+          -8.277157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "Pangasan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/ysrdKYoZZDpmEor1A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.149574,
+          -8.277349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "Kaliuluh",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/eDCkv4NFg4cKSSHy9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.177775,
+          -8.272748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "Wawaran",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/1wEMSja2x5qKKmtN9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.200563,
+          -8.26544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "Baban Gedhe",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/CtUDmfqkfiuM8QQM7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.211735,
+          -8.266216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "Dangkal",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/uB6uq4Q7eGiDRnWx7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.219062,
+          -8.260637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Ngoyan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/SLWkm6w6HW3shEV5A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.223308,
+          -8.265243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "Karang Bolong",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/KzcPbSahnjz7nXmG6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.256567,
+          -8.249444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "Ngantakulung",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/aQ3rf6ji1G7yDHfU6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.238156,
+          -8.255597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "Mbenges",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/gYK827ceVD7iRPkG6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.235324,
+          -8.258655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "Pidakan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/8Mbd4QqE7aVFP4HR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.24395,
+          -8.253314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "Watu Bale",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/4cqxaCFhtL5APjfk7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.254872,
+          -8.253633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "Watu Papak",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/9frqPWos8mg7z8sw5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.257318,
+          -8.247833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "Soge",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/o2KpN6ZNZGpsgSp1A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.263079,
+          -8.247615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "Genting",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/hKLGX5rhtSdUvJZw5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.276228,
+          -8.253091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "Wonocaki",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/6FXxZ1RrebPtPK8c8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.28083,
+          -8.257046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "name": "Teban",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/BeQ8DeyCKkBhSv2F6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.283852,
+          -8.261367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "name": "Siwil",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/GzUbpSXKRgMEy7mU9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.280595,
+          -8.264349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "name": "Pulau Kuntul",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/oUvx4mB1CAowWidJ8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.280273,
+          -8.269913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "name": "Watu Murep",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/3pmFbTzhNk2PVyU18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.286453,
+          -8.270104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "name": "Taman",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/fzGa7RN2aar2jxHs9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.303598,
+          -8.256811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "name": "Centakan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/TX1jsbNQtqHkzkdB8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.330162,
+          -8.266303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "name": "Kunir",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/LPdxGbqe7SL2hhJR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.335291,
+          -8.262629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "name": "Gondang",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/xiM4uTJi3omreQzw8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.342243,
+          -8.262013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "name": "Ngojan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/QLf3ksd8iDKJQcn66"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.348788,
+          -8.263839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "name": "Nguren",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/kYWuHxgFq8dMPjHRA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.352478,
+          -8.266122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "name": "Tinawu",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/izMAeDqWT6qyYwno6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.359154,
+          -8.265432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "name": "Kondang PLTU",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/Bi6VRMYvLvfudEVW6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.375438,
+          -8.264452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "name": "Congot Ndaki",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/CL8ASGLizkWcHDMXA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.376586,
+          -8.272521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 66,
+        "name": "Segoro Alas",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/XFbt6hksagoRx8DJ7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.384171,
+          -8.275164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 67,
+        "name": "Serop",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/wgqMSAPBmxATz7fb9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.386446,
+          -8.273604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 68,
+        "name": "Bakung",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/psfMmSkDJFZ1wcM79"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.390417,
+          -8.273715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 69,
+        "name": "Wawaran",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/zT3NNMNFbWpPYX3p7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.40386,
+          -8.270522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 70,
+        "name": "Tirisan",
+        "source": "LINK 70 PANTAI PACITAN.xlsx",
+        "google_maps_url": "https://maps.app.goo.gl/5nA7a3BR19eAYG3g7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.409167,
+          -8.274837
+        ]
+      }
+    }
+  ]
+}
