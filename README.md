@@ -1,2 +1,2 @@
 # pacitan-beach-atlas
-Interactive WebGIS of Pacitan Beaches - 70 Mile Sea Paradise
+Interactive WebGIS of Pacitan - 70 Mile Sea Paradise
